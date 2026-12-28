@@ -867,7 +867,7 @@
   const trackerChip = document.createElement('div');
   trackerChip.id = 'egg-tracker-chip';
   trackerChip.className = 'egg-tracker-chip';
-  trackerChip.innerHTML = '🥚 SECRETS: <span id="egg-found-count">0</span>/' + TOTAL_SECRETS;
+  trackerChip.innerHTML = '❓ SECRETS: <span id="egg-found-count">0</span>/' + TOTAL_SECRETS;
   document.body.appendChild(trackerChip);
 
   // Helper selectors
